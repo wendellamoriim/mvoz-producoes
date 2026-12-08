@@ -48,13 +48,14 @@ const Footer = () => {
             <h4 className="font-display text-sm font-semibold text-foreground mb-4 tracking-wider uppercase">Redes Sociais</h4>
             <div className="flex gap-3">
               {[
-                { icon: Instagram, href: "#" },
-                { icon: Youtube, href: "#" },
-                { icon: Facebook, href: "#" },
-              ].map(({ icon: Icon, href }, i) => (
+                { icon: Instagram, href: "https://www.instagram.com/mvozproducoes/", label: "Instagram" },
+                { icon: Youtube, href: "#", label: "YouTube" },
+                { icon: Facebook, href: "#", label: "Facebook" },
+              ].map(({ icon: Icon, href, label }, i) => (
                 <a
                   key={i}
                   href={href}
+                  aria-label={label}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors"
