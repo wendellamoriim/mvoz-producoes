@@ -50,7 +50,7 @@ const Footer = () => {
               {[
                 { icon: Instagram, href: "https://www.instagram.com/mvozproducoes/", label: "Instagram" },
                 { icon: Youtube, href: "https://www.youtube.com/@FalandoSerioPodcastpt", label: "YouTube" },
-                { icon: Facebook, href: "#", label: "Facebook" },
+                { icon: Facebook, href: "https://www.facebook.com/profile.php?id=61553946592840", label: "Facebook" },
               ].map(({ icon: Icon, href, label }, i) => (
                 <a
                   key={i}
