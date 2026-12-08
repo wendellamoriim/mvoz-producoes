@@ -1,4 +1,5 @@
 import { Instagram, Youtube, Facebook } from "lucide-react";
+import { Link } from "react-router-dom";
 import logo from "@/assets/logo.png";
 
 const Footer = () => {
@@ -19,11 +20,11 @@ const Footer = () => {
             <h4 className="font-display text-sm font-semibold text-foreground mb-4 tracking-wider uppercase">Menu</h4>
             <nav className="flex flex-col gap-2">
               {[
-                { label: "Início", href: "#inicio" },
-                { label: "Serviços", href: "#servicos" },
-                { label: "Portfólio", href: "#portfolio" },
-                { label: "Galeria", href: "#galeria" },
-                { label: "Contactos", href: "#contactos" },
+                { label: "Início", href: "/#inicio" },
+                { label: "Serviços", href: "/#servicos" },
+                { label: "Portfólio", href: "/#portfolio" },
+                { label: "Galeria", href: "/#galeria" },
+                { label: "Contactos", href: "/#contactos" },
               ].map((link) => (
                 <a
                   key={link.href}
@@ -62,6 +63,10 @@ const Footer = () => {
         <div className="mt-12 pt-8 border-t border-border text-center">
           <p className="text-xs text-muted-foreground font-sans">
             © {new Date().getFullYear()} M Voz Produções. Todos os direitos reservados.
+            <span className="mx-2">·</span>
+            <Link to="/politica-de-privacidade" className="hover:text-primary transition-colors">
+              Política de Privacidade
+            </Link>
           </p>
         </div>
       </div>

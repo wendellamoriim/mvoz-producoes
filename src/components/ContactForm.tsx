@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Send } from "lucide-react";
 import { toast } from "sonner";
+import { Link } from "react-router-dom";
 
 const serviceOptions = [
   "Estúdio de Podcast",
@@ -131,6 +132,14 @@ const ContactForm = () => {
             <Send size={16} />
             {loading ? "A enviar..." : "Solicitar Orçamento"}
           </button>
+
+          <p className="text-xs text-muted-foreground font-sans text-center">
+            Ao enviar este formulário, os seus dados serão usados apenas para responder ao seu pedido, conforme a nossa{" "}
+            <Link to="/politica-de-privacidade" className="text-primary hover:underline">
+              Política de Privacidade
+            </Link>
+            .
+          </p>
         </motion.form>
       </div>
     </section>
