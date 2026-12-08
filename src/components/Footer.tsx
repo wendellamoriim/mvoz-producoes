@@ -49,7 +49,7 @@ const Footer = () => {
             <div className="flex gap-3">
               {[
                 { icon: Instagram, href: "https://www.instagram.com/mvozproducoes/", label: "Instagram" },
-                { icon: Youtube, href: "#", label: "YouTube" },
+                { icon: Youtube, href: "https://www.youtube.com/@FalandoSerioPodcastpt", label: "YouTube" },
                 { icon: Facebook, href: "#", label: "Facebook" },
               ].map(({ icon: Icon, href, label }, i) => (
                 <a
