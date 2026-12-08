@@ -34,6 +34,12 @@ const Footer = () => {
                   {link.label}
                 </a>
               ))}
+              <Link
+                to="/politica-de-privacidade"
+                className="text-sm text-muted-foreground hover:text-primary transition-colors font-sans"
+              >
+                Política de Privacidade
+              </Link>
             </nav>
           </div>
 
